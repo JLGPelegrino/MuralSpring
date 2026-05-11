@@ -1,14 +1,17 @@
 <!DOCTYPE html>
 <html xmlns:th="http://www.thymeleaf.org">
 <head>
-    <title>Default Title</title>
+    <title th:text="#{app.titulo}">Default Title</title>
     <link rel="stylesheet" th:href="@{/css/style.css}">
 </head>
 <body>
 <div th:fragment="siteHeader">
     <div class="mural-header">
-        <b>Usuário:</b>
+        <b th:text="#{app.usuario}">Usuário:</b>
         <span th:text="${#authentication.name}">Teste</span>
+        &nbsp;|&nbsp;
+        <a th:href="@{/(lang=pt_BR)}">PT</a> |
+        <a th:href="@{/(lang=en)}">EN</a>
     </div>
 </div>
 </body>

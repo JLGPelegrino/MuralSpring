@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title th:text="#{app.titulo}">Mural</title>
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+</head>
+<body>
+<div>
+    <a th:href="@{/login(lang=pt_BR)}">PT</a> |
+    <a th:href="@{/login(lang=en)}">EN</a>
+</div>
+<h1 th:text="#{login.titulo}">Login</h1>
+<form th:action="@{/login}" method="post">
+    <label th:text="#{app.usuario}">Usuário:</label><br>
+    <input type="text" name="username"><br><br>
+    <label th:text="#{app.senha}">Senha:</label><br>
+    <input type="password" name="password"><br><br>
+    <button type="submit" th:text="#{login.entrar}">Entrar</button>
+</form>
+</body>
+</html>
